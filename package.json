@@ -1,0 +1,17 @@
+{
+  "name": "dakota-desktop-companion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A private, local 3D desktop dog companion.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "electron": "^38.1.2"
+  }
+}
